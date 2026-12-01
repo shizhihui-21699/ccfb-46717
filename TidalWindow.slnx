@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TidalWindow.Cli/TidalWindow.Cli.csproj" />
+    <Project Path="src/TidalWindow.Core/TidalWindow.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TidalWindow.Core.Tests/TidalWindow.Core.Tests.csproj" />
+  </Folder>
+</Solution>

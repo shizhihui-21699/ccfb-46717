@@ -1,0 +1,55 @@
+{
+  "vessel": {
+    "name": "远洋 18 号散货船",
+    "type": "BulkCarrier",
+    "staticDraftM": 17.5,
+    "blockCoefficient": 0.85,
+    "lengthM": 289,
+    "breadthM": 45
+  },
+  "points": [
+    {
+      "id": "SP1",
+      "name": "口门外浅点",
+      "chartedDepthM": 18.0,
+      "distanceFromEntranceNmi": 1.5,
+      "seabed": "Sand",
+      "tideSeriesId": "T1",
+      "waveAllowanceM": 0.2,
+      "ukcOverrideM": null
+    },
+    {
+      "id": "SP2",
+      "name": "航道中段浅点",
+      "chartedDepthM": 17.6,
+      "distanceFromEntranceNmi": 5.0,
+      "seabed": "Clay",
+      "tideSeriesId": "T1",
+      "waveAllowanceM": 0.0,
+      "ukcOverrideM": null
+    }
+  ],
+  "tideSeries": [
+    {
+      "id": "T1",
+      "samples": [
+        { "at": "2026-12-03T00:00:00+08:00", "heightM": 0.8 },
+        { "at": "2026-12-03T03:06:00+08:00", "heightM": 2.5 },
+        { "at": "2026-12-03T06:12:00+08:00", "heightM": 4.2 },
+        { "at": "2026-12-03T09:18:00+08:00", "heightM": 2.5 },
+        { "at": "2026-12-03T12:24:00+08:00", "heightM": 0.8 },
+        { "at": "2026-12-03T15:30:00+08:00", "heightM": 2.35 },
+        { "at": "2026-12-03T18:36:00+08:00", "heightM": 3.9 },
+        { "at": "2026-12-03T21:42:00+08:00", "heightM": 2.35 },
+        { "at": "2026-12-04T00:48:00+08:00", "heightM": 0.8 }
+      ]
+    }
+  ],
+  "speed": {
+    "fixed": 8.0,
+    "search": null
+  },
+  "interpolation": "pchip",
+  "searchFrom": null,
+  "searchTo": null
+}
